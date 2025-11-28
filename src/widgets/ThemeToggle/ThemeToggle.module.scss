@@ -1,0 +1,15 @@
+.btn {
+  background: transparent;
+  border: 1px solid rgba(0,0,0,0.08);
+  color: var(--text-color);
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  line-height: 1;
+}
+
+:global(.theme-dark) .btn {
+  border-color: rgba(255,255,255,0.08);
+  color: var(--text-color);
+}

@@ -1,0 +1,11 @@
+@use "variables/globals";
+@use "reset";
+
+.app {
+  background: var(--bg-color);
+  color: var(--text-color);
+  overflow: hidden;
+  min-height: 100vh;
+  font: var(--font-m);
+  font-family: var(--font-family-main), sans-serif !important;
+}
